@@ -2,6 +2,7 @@ Welcome to the Miniproject_RouthArray wiki!
 
 ### What is a control system?
 A control system is a system, which provides the desired response by controlling the output. The following figure shows the simple block diagram of a control system.
+
 ![](https://www.tutorialspoint.com/control_systems/images/block_diagram.jpg)
 
 ### What is the importance of stability?
